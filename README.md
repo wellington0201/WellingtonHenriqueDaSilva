@@ -1,33 +1,50 @@
 # Wellington Henrique da Silva
 
-**Analista de TI | Infraestrutura, Sistemas e Transformação Digital**
+**Analista de TI | Infraestrutura, Sistemas, Projetos e Transformação Digital**
 
-Graduando em Gestão da Tecnologia da Informação pela Fatec Catanduva. Atuo com infraestrutura corporativa, sistemas empresariais, automação, projetos e liderança operacional, combinando experiência técnica e visão de negócio.
+Catanduva, SP · Brasil | [LinkedIn — contato profissional](https://www.linkedin.com/in/wellington-henrique-247116232/)
 
-## Portfólio profissional
+Atuo na interseção entre tecnologia e negócio: sustento ambientes corporativos, desenvolvo soluções para processos operacionais e acompanho projetos de melhoria. Minha experiência comercial complementa a atuação técnica, permitindo compreender necessidades empresariais e traduzi-las em soluções aplicáveis.
 
-| Case | Competências |
+Graduando em Gestão da Tecnologia da Informação pela Fatec Catanduva, com interesse em liderança, governança e inovação.
+
+## Projetos em destaque
+
+| Projeto | Aplicação no negócio | Situação |
+| --- | --- | --- |
+| [Gestão de licitações e oportunidades](cases/sistemas.md#gestão-de-licitações-e-oportunidades) | Organização de oportunidades, cotações e atividades | Experiência em produção |
+| [Gestão de transportes e fretes (TMS)](cases/sistemas.md#gestão-de-transportes-e-fretes-tms) | Controle operacional e visibilidade gerencial | Experiência em produção |
+| [Service Desk e indicadores de TI](cases/gestao.md#service-desk-e-indicadores) | Rastreabilidade e gestão de atendimentos | Experiência em produção |
+| [Migração de ERP](cases/sistemas.md#migração-de-erp) | Modernização de infraestrutura e continuidade | Implantação validada |
+| [Infraestrutura e continuidade](cases/infraestrutura.md) | Virtualização, conectividade e recuperação | Experiência operacional |
+| [Identificação técnica e consulta de produtos](cases/sistemas.md#identificação-técnica-e-consulta-de-produtos) | Digitalização e padronização de informações | Experiência em produção |
+| [Gestão de TI e projetos](cases/gestao.md) | Planejamento, fornecedores, riscos e liderança | Experiência e propostas |
+
+Os cases apresentam contribuições profissionais generalizadas, não produtos comerciais disponíveis para instalação.
+
+## Competências
+
+| Área | Conhecimentos e experiência |
 | --- | --- |
-| [Infraestrutura e continuidade operacional](cases/infraestrutura.md) | Virtualização, redes, redundância, backup e gestão de mudanças |
-| [Sistemas e transformação digital](cases/sistemas.md) | ERP, logística, automação comercial e digitalização de processos |
-| [Gestão de serviços, projetos e liderança](cases/gestao.md) | Indicadores, fornecedores, planejamento e desenvolvimento de pessoas |
+| Infraestrutura e operações | Linux, Windows Server, Proxmox, redes, VPN, Active Directory, backup |
+| Sistemas e dados | ERP, MySQL, SQL, Power BI, indicadores |
+| Automação e desenvolvimento | Python, Google Apps Script, C#, .NET, Git |
+| Gestão | Projetos, fornecedores, gestão de serviços, documentação, processos e liderança operacional |
 
-## Repositórios existentes
+## Projetos e estudos em código
 
-- [Service Desk Platform](https://github.com/wellington0201/service-desk-platforme) — documentação de uma solução de gestão de chamados e indicadores baseada em experiência prática; versão pública em estruturação.
-- [Sistema de registro de vendas em C#](https://github.com/wellington0201/sistema-vendas-csharp) — lógica comercial, validação e interface gráfica.
-- [Calculadora de IMC em C#](https://github.com/wellington0201/calculadora-imc-csharp) — validação de entradas e estruturas condicionais.
-- [Calculadora com validação](https://github.com/wellington0201/CalculadoraComVerifica-o) — lógica de programação e tratamento de erros.
+- [Service Desk Platform](https://github.com/wellington0201/service-desk-platforme) — documentação pública e evolução planejada de uma plataforma de atendimento, inspirada em experiência operacional.
+- [Sistema de registro de vendas em C#](https://github.com/wellington0201/sistema-vendas-csharp) — lógica de negócio e interface gráfica.
+- [Calculadora com validação](https://github.com/wellington0201/CalculadoraComVerifica-o) e [calculadora de IMC](https://github.com/wellington0201/calculadora-imc-csharp) — fundamentos de programação, tratamento de entradas e regras de cálculo.
 
-## Áreas de atuação e conhecimentos
+## Oportunidades e colaboração
 
-- Infraestrutura: Linux, Windows Server, virtualização, redes e serviços de diretório.
-- Sistemas e dados: ERP, MySQL, SQL e Power BI.
-- Automação e desenvolvimento: Python, Google Apps Script, C#, .NET e Git.
-- Gestão: projetos, documentação, processos, fornecedores e liderança operacional.
+Aberto a conversas sobre oportunidades profissionais, projetos personalizados de tecnologia, automação de processos, sistemas empresariais, infraestrutura e indicadores gerenciais.
 
-## Direção profissional
+Se sua organização precisa estruturar um processo, integrar informações ou desenvolver uma solução sob medida, podemos conversar sobre o problema, o escopo e a viabilidade técnica.
 
-Consolidar minha trajetória em tecnologia e ampliar minha contribuição para a gestão de TI, a inovação e a eficiência empresarial.
+**Contato:** [LinkedIn](https://www.linkedin.com/in/wellington-henrique-247116232/).
 
-**Nota de confidencialidade:** os cases apresentam relatos generalizados de experiência profissional. Não incluem código proprietário, dados corporativos, configurações reais ou documentos internos. Diagramas são conceituais.
+---
+
+*Confidencialidade: os relatos não incluem dados de clientes, código corporativo, credenciais, configurações reais ou documentos internos. Diagramas e modelos são conceituais. Novas soluções devem ser desenvolvidas de forma independente, respeitando a propriedade intelectual e as obrigações de confidencialidade.*

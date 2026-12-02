@@ -1,29 +1,50 @@
 # Infraestrutura e continuidade operacional
 
-## Disponibilidade de serviços
+[Voltar ao portfólio](../README.md)
 
-**Desafio:** sustentar serviços corporativos e reduzir o impacto de interrupções de conectividade.
+## Virtualização e gestão de servidores
 
-**Atuação:** diagnóstico de incidentes, planejamento de conectividade alternativa, acompanhamento de fornecedores, implantação de redundância e testes operacionais.
+**Status:** experiência operacional.
 
-**Competências:** administração de redes, virtualização, sistemas operacionais, análise de incidentes e continuidade de negócio.
+Atuação na implantação e administração de ambientes virtualizados, preparação de máquinas virtuais, organização de recursos e documentação técnica. Experiência em Proxmox e sistemas Linux e Windows Server.
 
-**Resultado qualitativo:** experiência prática na implantação de contingência e no restabelecimento de serviços. A disponibilidade depende de testes recorrentes e manutenção.
+**Valor para o negócio:** apoio à organização da infraestrutura e à sustentação dos serviços corporativos.
 
-## Backup e recuperação
+## Conectividade e contingência
 
-**Atuação:** acompanhamento de rotinas de backup, implantação de backup em nuvem e elaboração de propostas de melhoria da recuperação de ambientes virtualizados.
+**Status:** experiência em implantação e testes.
 
-**Aprendizado:** distinguir execução de backup de capacidade comprovada de restauração, estabelecer critérios de recuperação e documentar evidências.
+**Desafio:** reduzir o impacto de interrupções de conectividade sobre a operação.
 
-## Modelo conceitual de laboratório
+**Minha contribuição:** diagnóstico de incidentes, planejamento de alternativas, cotação e acompanhamento de fornecedores, implantação de redundância e testes operacionais.
+
+**Resultado qualitativo:** experiência em contingência e restabelecimento de serviços. A redundância depende de validação contínua e não representa garantia de disponibilidade.
 
 ```mermaid
 flowchart LR
- A[Conectividade A] --> G[Gateway de teste]
- B[Conectividade B] --> G
+ A[Conexão A de laboratório] --> G[Gateway de teste]
+ B[Conexão B de laboratório] --> G
  G --> S[Serviço fictício]
- S --> C[Cópia de segurança de teste]
 ```
 
-Modelo exclusivamente ilustrativo. Não representa a topologia, controles ou configurações de um ambiente real.
+Diagrama ilustrativo, sem relação com topologia, endereços ou configurações de ambientes reais.
+
+## Gestão de incidentes críticos
+
+**Status:** experiência operacional.
+
+Atuação na recuperação de serviço corporativo de comunicação, incluindo diagnóstico por camadas, análise de registros, planejamento de intervenção, preservação de dados e validação do funcionamento.
+
+**Competências:** análise de causa, administração de serviços, troubleshooting, gestão de mudanças e comunicação operacional.
+
+## Backup e recuperação
+
+**Status:** implantação de backup em nuvem e planejamento de melhorias de recuperação.
+
+Acompanhamento de rotinas de backup, documentação e propostas de proteção de ambientes virtualizados. A implantação de uma rotina não equivale à comprovação de recuperabilidade.
+
+**Práticas recomendadas:** definir objetivos de recuperação com o negócio, validar alertas e integridade, manter cópias protegidas e executar testes de restauração em ambiente isolado.
+
+---
+
+O documento apresenta experiência profissional e conceitos gerais. Não divulga configurações, versões de sistemas em produção, ativos, fornecedores, incidentes específicos ou lacunas de segurança.
