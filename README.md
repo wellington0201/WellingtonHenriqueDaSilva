@@ -1,61 +1,33 @@
-# 👋 Olá, eu sou Wellington Henrique
+# Wellington Henrique da Silva
 
-🎯 Em transição para a área de **Desenvolvimento de Software**
+**Analista de TI | Infraestrutura, Sistemas e Transformação Digital**
 
----
+Graduando em Gestão da Tecnologia da Informação pela Fatec Catanduva. Atuo com infraestrutura corporativa, sistemas empresariais, automação, projetos e liderança operacional, combinando experiência técnica e visão de negócio.
 
-## 🚀 Tecnologias que estou aprendendo
+## Portfólio profissional
 
-* C#
-* .NET
-* Windows Forms
-* Git e GitHub
-Lógica de Programação
-Validação de dados
+| Case | Competências |
+| --- | --- |
+| [Infraestrutura e continuidade operacional](cases/infraestrutura.md) | Virtualização, redes, redundância, backup e gestão de mudanças |
+| [Sistemas e transformação digital](cases/sistemas.md) | ERP, logística, automação comercial e digitalização de processos |
+| [Gestão de serviços, projetos e liderança](cases/gestao.md) | Indicadores, fornecedores, planejamento e desenvolvimento de pessoas |
 
----
+## Repositórios existentes
 
-📌 Projetos em destaque
-🧮 Calculadora em C#
+- [Service Desk Platform](https://github.com/wellington0201/service-desk-platforme) — documentação de uma solução de gestão de chamados e indicadores baseada em experiência prática; versão pública em estruturação.
+- [Sistema de registro de vendas em C#](https://github.com/wellington0201/sistema-vendas-csharp) — lógica comercial, validação e interface gráfica.
+- [Calculadora de IMC em C#](https://github.com/wellington0201/calculadora-imc-csharp) — validação de entradas e estruturas condicionais.
+- [Calculadora com validação](https://github.com/wellington0201/CalculadoraComVerifica-o) — lógica de programação e tratamento de erros.
 
-Aplicação com:
+## Áreas de atuação e conhecimentos
 
-Validação de entrada (TryParse)
-Estrutura switch case
-Tratamento de divisão por zero
-Interface Windows Forms
-⚖️ Calculadora de IMC
+- Infraestrutura: Linux, Windows Server, virtualização, redes e serviços de diretório.
+- Sistemas e dados: ERP, MySQL, SQL e Power BI.
+- Automação e desenvolvimento: Python, Google Apps Script, C#, .NET e Git.
+- Gestão: projetos, documentação, processos, fornecedores e liderança operacional.
 
-Sistema que realiza o cálculo de IMC com base em peso e altura:
+## Direção profissional
 
-Classificação automática (abaixo do peso, normal, etc.)
-Validação de dados
-Interface simples e funcional
-🛒 Sistema de Registro de Vendas
+Consolidar minha trajetória em tecnologia e ampliar minha contribuição para a gestão de TI, a inovação e a eficiência empresarial.
 
-Projeto com foco em lógica de negócio:
-
-Cadastro de produtos
-Cálculo de valores
-Aplicação de regras (descontos, etc.)
-Simulação de um sistema real
-🎯 Objetivo
-
-Busco uma oportunidade como Desenvolvedor Júnior, onde eu possa:
-
-Evoluir tecnicamente
-Contribuir com projetos reais
-Aprender boas práticas de desenvolvimento
-📚 Atualmente estudando
-Programação orientada a objetos (POO)
-Desenvolvimento com .NET
-Estrutura de dados
-Boas práticas de código
-📫 Contato
-LinkedIn: https://www.linkedin.com/in/wellington-henrique-247116232/
-Email: wellingtonhsilva625@gmail.com
-⚡ Sobre mim
-
-Sou dedicado, focado em evolução constante e estou construindo minha base sólida em desenvolvimento para ingressar no mercado o mais rápido possível.
-
----
+**Nota de confidencialidade:** os cases apresentam relatos generalizados de experiência profissional. Não incluem código proprietário, dados corporativos, configurações reais ou documentos internos. Diagramas são conceituais.
