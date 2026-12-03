@@ -49,6 +49,20 @@ Modelo genérico, não reprodução de procedimentos ou orçamentos corporativos
 
 Experiência na elaboração de planos de melhoria em TI, proteção de dados, backup de ambientes virtualizados e gestão de acessos. Ênfase em avaliação de riscos, priorização, documentação e continuidade de negócio.
 
+## Governança de processos empresariais — TMS
+
+**Status:** controles operacionais em produção; evolução funcional em andamento.
+
+Atuação como responsável técnico e funcional por uma solução de gestão de fretes que conecta necessidades da logística, supervisão e gestão. O trabalho inclui traduzir regras de negócio em controles de sistema, organizar o fluxo de decisão e documentar responsabilidades operacionais.
+
+- Aprovação por perfis e alçadas, com validação no servidor e registro de exceções.
+- Rastreabilidade de decisões, cancelamentos e eventos operacionais.
+- Documentação funcional para orientação de usuários e documentação técnica para sustentação e evolução.
+- Gestão de mudanças por versões, com testes, cópias de segurança e procedimento de reversão.
+- Indicadores para acompanhamento de fretes, custos relativos e desempenho operacional.
+
+A responsabilidade pela solução não equivale à autoridade formal de aprovar despesas nem à gestão hierárquica das áreas usuárias. O [case completo do TMS](tms.md) detalha o escopo entregue e as próximas etapas.
+
 ## Estruturação de processos e liderança
 
 **Status:** experiência operacional e iniciativas propostas.

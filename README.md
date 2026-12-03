@@ -12,8 +12,8 @@ Graduando em Gestão da Tecnologia da Informação pela Fatec Catanduva, com int
 
 | Projeto | Aplicação no negócio | Situação |
 | --- | --- | --- |
+| [TMS — Gestão de transportes e fretes](cases/tms.md) | Cotação, integrações, alçadas de aprovação, gestão de entregas e indicadores | Em produção · evolução em dez/2026 |
 | [Gestão de licitações e oportunidades](cases/sistemas.md#gestão-de-licitações-e-oportunidades) | Organização de oportunidades, cotações e atividades | Experiência em produção |
-| [Gestão de transportes e fretes (TMS)](cases/sistemas.md#gestão-de-transportes-e-fretes-tms) | Controle operacional e visibilidade gerencial | Experiência em produção |
 | [Service Desk e indicadores de TI](cases/gestao.md#service-desk-e-indicadores) | Rastreabilidade e gestão de atendimentos | Experiência em produção |
 | [Migração de ERP](cases/sistemas.md#migração-de-erp) | Modernização de infraestrutura e continuidade | Implantação validada |
 | [Infraestrutura e continuidade](cases/infraestrutura.md) | Virtualização, conectividade e recuperação | Experiência operacional |
@@ -28,8 +28,8 @@ Os cases apresentam contribuições profissionais generalizadas, não produtos c
 | --- | --- |
 | Infraestrutura e operações | Linux, Windows Server, Proxmox, redes, VPN, Active Directory, backup |
 | Sistemas e dados | ERP, MySQL, SQL, Power BI, indicadores |
-| Automação e desenvolvimento | Python, Google Apps Script, C#, .NET, Git |
-| Gestão | Projetos, fornecedores, gestão de serviços, documentação, processos e liderança operacional |
+| Automação e desenvolvimento | Python, JavaScript, HTML/CSS, Google Apps Script, integração de APIs, C#, .NET, Git |
+| Gestão | Projetos, fornecedores, gestão de serviços, governança de processos, documentação e liderança operacional |
 
 ## Projetos e estudos em código
 

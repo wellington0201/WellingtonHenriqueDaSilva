@@ -30,25 +30,17 @@ flowchart LR
 
 ## Gestão de transportes e fretes (TMS)
 
-**Status:** experiência em produção.
+**Status:** em produção, com evolução publicada em dezembro de 2026.
 
-**Desafio de negócio:** organizar informações de transporte e apoiar o acompanhamento operacional e gerencial de fretes.
+**Desafio de negócio:** reduzir a dispersão de registros e o retrabalho na cotação e no acompanhamento de transportes, estruturando um fluxo integrado entre operação e gestão.
 
-**Minha contribuição:** elaboração de solução digital, evolução de funcionalidades conforme necessidades do processo e estruturação de informações para acompanhamento.
+**Minha contribuição:** responsabilidade técnica e funcional pela evolução da solução, incluindo regras de negócio, integrações, estruturação de dados, implantação e documentação técnica e operacional.
 
-**Competências:** análise de requisitos, regras de negócio, gestão logística, organização de dados e melhoria contínua.
+**Escopo em produção:** entrada de solicitações, cotação por tabelas e API, comparação de alternativas, aprovação por alçadas, acompanhamento de coletas e entregas, histórico consolidado, exportação e indicadores.
 
-**Valor para o negócio:** centralização de informações e apoio à gestão de transportes.
+**Valor para o negócio:** rastreabilidade, padronização das decisões, visibilidade dos custos de frete e apoio à gestão logística. Resultados financeiros não são divulgados nem estimados sem medição.
 
-```mermaid
-flowchart LR
- A[Demanda de transporte] --> B[Registro operacional]
- B --> C[Acompanhamento]
- C --> D[Consolidação de informações]
- D --> E[Visão gerencial]
-```
-
-**Aplicações possíveis:** distribuidores, empresas de logística e organizações que precisam acompanhar fretes e operações de transporte.
+**[Leia o case completo do TMS: arquitetura conceitual, governança, funcionalidades e evolução](tms.md).**
 
 ## Identificação técnica e consulta de produtos
 
