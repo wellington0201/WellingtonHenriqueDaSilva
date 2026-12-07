@@ -12,6 +12,7 @@ Graduando em Gestão da Tecnologia da Informação pela Fatec Catanduva, com int
 
 | Projeto | Aplicação no negócio | Situação |
 | --- | --- | --- |
+| [Plataforma corporativa de automação — n8n](cases/automacao-n8n.md) | Infraestrutura self-hosted, segurança e automação de processos | Operacional para homologação · dez/2026 |
 | [TMS — Gestão de transportes e fretes](cases/tms.md) | Cotação, integrações, alçadas de aprovação, gestão de entregas e indicadores | Em produção · evolução em dez/2026 |
 | [Gestão de licitações e oportunidades](cases/sistemas.md#gestão-de-licitações-e-oportunidades) | Organização de oportunidades, cotações e atividades | Experiência em produção |
 | [Service Desk e indicadores de TI](cases/gestao.md#service-desk-e-indicadores) | Rastreabilidade e gestão de atendimentos | Experiência em produção |
@@ -26,9 +27,9 @@ Os cases apresentam contribuições profissionais generalizadas, não produtos c
 
 | Área | Conhecimentos e experiência |
 | --- | --- |
-| Infraestrutura e operações | Linux, Windows Server, Proxmox, redes, VPN, Active Directory, backup |
-| Sistemas e dados | ERP, MySQL, SQL, Power BI, indicadores |
-| Automação e desenvolvimento | Python, JavaScript, HTML/CSS, Google Apps Script, integração de APIs, C#, .NET, Git |
+| Infraestrutura e operações | Linux, Windows Server, Proxmox, Docker Compose, redes, VPN, Active Directory, proxy reverso, TLS, hardening, backup |
+| Sistemas e dados | ERP, MySQL, PostgreSQL, SQL, Power BI, indicadores |
+| Automação e desenvolvimento | n8n, Bash, systemd, Python, JavaScript, HTML/CSS, Google Apps Script, integração de APIs, C#, .NET, Git |
 | Gestão | Projetos, fornecedores, gestão de serviços, governança de processos, documentação e liderança operacional |
 
 ## Projetos e estudos em código
